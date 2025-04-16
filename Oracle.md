@@ -15,5 +15,4 @@
 - [Oracle Database入門 - データベース設定編](https://www.youtube.com/watch?v=MDD9A1QAUqg&ab_channel=JapanOracleDevelopers)
 - [Oracle Database入門 - アーキテクチャ編](https://www.youtube.com/watch?v=D0zr8Xiof1Q&ab_channel=JapanOracleDevelopers)
 - [Oracle Database入門 - バックアップ・リカバリ編](https://www.youtube.com/watch?v=mEMuvnfhb18&ab_channel=JapanOracleDevelopers)
-
--[Oracle Data Pumpによるエクスポートとインポート](https://www.youtube.com/watch?v=ysJdrpuwkNY&ab_channel=JapanOracleDevelopers)
+- [Oracle Data Pumpによるエクスポートとインポート](https://www.youtube.com/watch?v=ysJdrpuwkNY&ab_channel=JapanOracleDevelopers)
