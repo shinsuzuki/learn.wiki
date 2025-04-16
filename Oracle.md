@@ -9,6 +9,9 @@
 
 - [ユージ＆ギョータの実践データベース講座](https://www.oracle.com/jp/techincal-resource/article/jissenn12c/jissen12c.html)
 
+
+- [SQL*Plus の使い方](https://www.shift-the-oracle.com/sqlplus/)
+
 # 動画
 - [Oracle Database入門 - 概要編](https://www.youtube.com/watch?v=92_F6bMX2r8&ab_channel=JapanOracleDevelopers)
 - [Oracle Database入門 - データベース構築編](https://www.youtube.com/watch?v=OKGyf8ta3Ys&ab_channel=JapanOracleDevelopers)
