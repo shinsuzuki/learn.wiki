@@ -11,3 +11,6 @@
 
 # 動画
 - [Oracle Database入門 - 概要編](https://www.youtube.com/watch?v=92_F6bMX2r8&ab_channel=JapanOracleDevelopers)
+- [Oracle Database入門 - データベース構築編](https://www.youtube.com/watch?v=OKGyf8ta3Ys&ab_channel=JapanOracleDevelopers)
+- [Oracle Database入門 - データベース設定編](https://www.youtube.com/watch?v=MDD9A1QAUqg&ab_channel=JapanOracleDevelopers)
+- [Oracle Database入門 - アーキテクチャ編](https://www.youtube.com/watch?v=D0zr8Xiof1Q&ab_channel=JapanOracleDevelopers)
