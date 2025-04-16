@@ -10,6 +10,7 @@
 - [ユージ＆ギョータの実践データベース講座](https://www.oracle.com/jp/techincal-resource/article/jissenn12c/jissen12c.html)
 
 
+- [データベースの構築と初期設定](https://www.shift-the-oracle.com/config/)
 - [SQL*Plus の使い方](https://www.shift-the-oracle.com/sqlplus/)
 
 # 動画
