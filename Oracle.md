@@ -1,4 +1,6 @@
 # 参考リンク
+- [SHIFT the Oracle](https://www.shift-the-oracle.com/)
+
 - [6 SQL Developerチュートリアル: 小規模データベースのオブジェクトの作成](https://docs.oracle.com/cd/F51516_01/rptug/sql-developer-tutorial.html#GUID-FB797652-CEBA-48DC-81BE-23F4DD13A20A)
 
 - [[Oracle SQL Developerを用いたデータベースユーザ作成方法について](https://blog.logical.co.jp/entry/2021/08/20/135808)](https://blog.logical.co.jp/entry/2021/08/20/135808)
