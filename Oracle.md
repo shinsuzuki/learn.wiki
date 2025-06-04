@@ -22,3 +22,32 @@
 - [Oracle Database入門 - アーキテクチャ編](https://www.youtube.com/watch?v=D0zr8Xiof1Q&ab_channel=JapanOracleDevelopers)
 - [Oracle Database入門 - バックアップ・リカバリ編](https://www.youtube.com/watch?v=mEMuvnfhb18&ab_channel=JapanOracleDevelopers)
 - [Oracle Data Pumpによるエクスポートとインポート](https://www.youtube.com/watch?v=ysJdrpuwkNY&ab_channel=JapanOracleDevelopers)
+
+
+# SQL Developer でSQLを生成
+オブジェクト（テーブル/ビュー）をSQLワークシートにドラッグ＆ドロップする
+この方法で簡単にSELECT文を生成できます。
+
+**手順:**
+
+1. SQL Developerを開き、接続したいデータベースに接続します。
+
+1. 左側の「接続」ナビゲータペインで、SELECT文を生成したいテーブルまたはビューを見つけます。
+
+1. そのテーブルまたはビューをSQLワークシートにドラッグ＆ドロップします。
+
+1. ドラッグ＆ドロップすると、いくつかのオプションが表示されます。
+
+` 「Insert into ...」`
+` 「Update ...」`
+` 「Delete from ...」`
+` 「Select ...」`
+` 「Select * from ...」`
+` 「PL/SQL Block」`
+
+
+* ここで「Select ...」または「Select * from ...」を選択します。
+
+1. 「Select ...」 を選択すると、テーブルの全列を含むSQL文が生成されます。
+1. 「Select * from ...」 を選択すると、SELECT * FROM テーブル名; というシンプルなSQL文が生成されます。
+1. 選択したSQL文がSQLワークシートに貼り付けられます。必要に応じてカスタマイズし、実行します。
