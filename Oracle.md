@@ -59,6 +59,9 @@
 #### （シングルクォート） +（値） + （シングルコード ＋カンマ）<br>
 _"insert into member values ("_ _&_ **"'" & $B3 & "',"** _&_ **"'" & $C3 & "',"** _&_ **"'" & $D3 & "'"**  _&")"_
 
-
+#### カラム追加（削除フラグ）
+```sql
+ALTER TABLE dept ADD (DELETE_FLAG NUMBER(1,0) DEFAULT 0 NOT NULL);
+```
 
 
