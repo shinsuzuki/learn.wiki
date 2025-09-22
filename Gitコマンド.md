@@ -285,6 +285,11 @@
 ### リモート追跡ブランチを指定ブランチに統合
 > $ git merge <remote_torack_brancch\> <branch\>
 
+### リモートの変更をダウンロードし、すぐに現在の作業ブランチにマージ
+> $ git pull
+
+> $ git pull <remote_branch> <branch>
+
 ### リモートリポジトリが .git/config に指定されている場合､現在のブランチのリモートの履歴を更新
 > $ git push
 
