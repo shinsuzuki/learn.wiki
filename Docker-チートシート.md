@@ -1,7 +1,7 @@
 ## cheat sheet
 ### バージョン
 
-```ps1
+``` ps1
 ps> docker version
  Version:           27.5.1
  API version:       1.47
