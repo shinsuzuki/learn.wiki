@@ -61,7 +61,7 @@ git init
 
 ## 指定した名前でローカルリポジトリを作成
 ``` gitattributes
-git init <project_name
+git init <project_name>
 ```
 
 ## リモートリポジトリの設定を指定した名前で追加
