@@ -1,10 +1,7 @@
-# PowerShellポリシー
+# 実行ポリシーを変更せずに使う手法
 - [PowerShellの実行ポリシーを変更せずに使う手法](https://mid-v-labo.com/zikkoupolicy-nochange/)
 
-
-
-
-# 参考リンク
+# 外部コマンドの戻り値と標準エラー出力を取得する方法
 
 - [PowerShell:外部コマンドの戻り値と標準エラー出力を取得する方法](https://ameblo.jp/consa-spo/entry-12568007651.html)
 
@@ -35,6 +32,8 @@ True
 The result is false, the test failed.
 ```
 
+
+# Log4netを利用
 
 - log4net
 
@@ -72,7 +71,8 @@ $xmlFile = $appdir + "log4net\log4net.xml";
 $configFile = Get-Item $xmlFile;
 [log4net.Config.XmlConfigurator]::Configure($configFile);
 
-#ロガーの定義
+
+# ロガーの定義
 $logger = [log4net.LogManager]::GetLogger($script:myInvocation.MyCommand.Name);
 
 #log4netでログ出力
