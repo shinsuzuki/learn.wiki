@@ -332,7 +332,7 @@ git stash apply	 # 最新のスタッシュを適用し、残す
 ``` 
 
 ``` gitattributes
-git stash apply stash@{N} #N番目のスタッシュを適用し、残す
+git stash apply stash@{N} # N番目のスタッシュを適用し、残す
 ``` 
 
 ``` gitattributes
@@ -340,7 +340,7 @@ git stash clear # 全削除
 ```
 
 ``` gitattributes
-git stash list #リスト標示
+git stash list # リスト標示
 ```
 
 ``` gitattributes
