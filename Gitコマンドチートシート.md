@@ -66,18 +66,18 @@ git init <project_name
 
 ## リモートリポジトリの設定を指定した名前で追加
 ``` gitattributes
-git remote add <name\> <url\>
+git remote add <name> <url>
 ```
 
 ## リモートリポジトリの設定を変更
 ``` gitattributes
-git remote rename <old_name\> <new_name\>
+git remote rename <old_name> <new_name>
 ```
 
 ## 指定したURLのリポジトリをローカルリポジトリとして複製
 ※destination_dirを省略した場合ソースリポジトリをベースとしたディレクトリを作成する
 ``` gitattributes
-git clone <source_url\> <destination_dir\>
+git clone <source_url> <destination_dir>
 ```
 
 
@@ -90,7 +90,7 @@ git status
 
 ## ワーキングディレクトリの変更をステージングエリアに追加
 ``` gitattributes
-git add <file\>
+git add <file>
 ```
 
 ## ワーキングディレクトリの変更をステージングエリアに追加（予行演習）
@@ -105,17 +105,17 @@ git add --all
 
 ## ワーキングディレクトリの全ての変更をhunk毎､対話的に追加
 ``` gitattributes
-git add --patch <file\>
+git add --patch <file>
 ```
 
 ## ワーキングディレクトリの変更をコミットしたバージョンに戻す
 ``` gitattributes
-git checkout -- <file\>
+git checkout -- <file>
 ```
 
 ## ステージングエリアから削除､ファイルへの変更は残す
 ``` gitattributes
-git reset <file\>
+git reset <file>
 ``` 
 
 ## ステージングエリアから削除､ファイルへの変更内容は全て破棄
@@ -125,7 +125,7 @@ git reset --hard
 
 ## ワーキングディレクトリとステージングエリアの差分を表示
 ``` gitattributes
-git diff <file\>
+git diff <file>
 ```
 
 ## ステージングされた変更をコミット(簡易)
@@ -142,7 +142,7 @@ git commit
 
 ## 特定のコミットを指定してそれをコミット
 ``` gitattributes
-git cherry-pick <commit_id\>
+git cherry-pick <commit_id>
 ```
 
 ## 直近のコミットメッセエージを修正する
@@ -177,23 +177,23 @@ git branch -v
 ※現在のHEADが指し示すブランチから作成､チェックアウトは行われていない  
 
 ``` gitattributes
-git branch <branch_name\>
+git branch <branch_name>
 ```
 
 ## 指定したブランチに切り替え
 ※コミットしていない変更内容はそのまま  
 ``` gitattributes
-git checkout <branch_name\>
+git checkout <branch_name>
 ``` 
 
 ## 指定したブランチの作成と切り替えを同時に行う
 ``` gitattributes
-git checkout -b <branch_name\>
+git checkout -b <branch_name>
 ``` 
 
 ## 指定したブランチの履歴を現在のブランチにマージ
 ``` gitattributes
-git merge <branch_name\>
+git merge <branch_name>
 ```
 
 ## マージの中止
@@ -203,28 +203,28 @@ git merge --abort
 
 ## 指定したローカルブランチを削除(未コミット､チェックアウト中は不可)
 ``` gitattributes
-git branch -d <branch_name\>
+git branch -d <branch_name>
 ```
 
 
 ## 指定したローカルブランチを削除(未コミットでも強制削除)
 ``` gitattributes
-git branch -D <branch_name\>
+git branch -D <branch_name>
 ``` 
 
 ## 指定したブランチ名を変更
 ``` gitattributes
-git branch -m <branch_name\>
+git branch -m <branch_name>
 ```
 
 ## ステージングエリアの変更内容をワーキングディレクトリに上書き
 ``` gitattributes
-git checkout <file\>
+git checkout <file>
 ```
 
 ## 特定のコミットを指定しチェックアウト
 ``` gitattributes
-git checkout <commit_id\>
+git checkout <commit_id>
 ``` 
 
 ## 特定のコミットを指定しチェックアウトした後に何かしら作業､で本来の HEAD (master) に戻る
@@ -234,22 +234,22 @@ git checkout -f master
 
 ## タグを作成（現在のブランチ）
 ``` gitattributes
-git tag <tag_name\>
+git tag <tag_name>
 ``` 
 
 ## タグを作成（現在のブランチ､注釈付き､エディタが立ち上がるのでメッセージを入力）
 ``` gitattributes
-git tag -a <tag_name\>
+git tag -a <tag_name>
 ``` 
 
 ## タグを作成（後から指定したブランチに対して､注釈付き）
 ``` gitattributes
-git tag -a <tag_name\> -m <message\> <commit_id\>
+git tag -a <tag_name> -m <message> <commit_id>
 ``` 
 
 ## タグの削除
 ``` gitattributes
-git tag -d <tag_name\>
+git tag -d <tag_name>
 ```
 
 
@@ -268,33 +268,33 @@ git rebase <branch_name>
 
 ## ファイルの削除(ワーキングディレクトリにあるファイルを削除､ステージングエリアに追加)
 ``` gitattributes
-git rm <file\>
+git rm <file>
 ``` 
 
 ## ファイルの削除(ステージングエリアにあるファイルのみを削除)
 ``` gitattributes
-git rm --cached <file\>
+git rm --cached <file>
 ``` 
 
 ## ワーキングディレクトリのファイル名(ディレクトリ名)を変更､ステージングエリアに追加
 ``` gitattributes
-git mv <file-original\> <file-renamed\>
+git mv <file-original> <file-renamed>
 ``` 
 
 
 ## 指定したファイルをcommit_idの内容に戻し､かつステージングエリアに追加される
 ``` gitattributes
-git checkout <commit_id\> <file_name\>
+git checkout <commit_id> <file_name>
 ``` 
 
 ## .gitignore で指定する前に登録したファイルを削除
 ``` gitattributes
-git rm --cached <target_file\>
+git rm --cached <target_file>
 ``` 
 
 ## .gitignore で指定する前に登録したディレクトリを削除(物理ファイルは削除されず､インデックスからのみ削除)
 ``` gitattributes
-git rm -r --cached <target_dir\>
+git rm -r --cached <target_dir>
 ``` gitattributes
 
 ## ワーキングディレクトリの追跡対象外のファイルをもとに戻す(削除対象を確認)
@@ -370,7 +370,7 @@ git log --oneline
 
 ## 2つのブランチ間の差分を表示
 ``` gitattributes
-git diff <first_branch\> <second_branch\>
+git diff <first_branch> <second_branch>
 ``` 
 
 ## ステージングエリアと最新のコミットの差分を表示
@@ -386,41 +386,41 @@ git diff --staged
 
 ## 指定されたコミットのメタ情報と変更内容を表示
 ``` gitattributes
-git show <commit_id\>
+git show <commit_id>
 ``` 
 
 ## 指定されたファイルの各行毎に､最終変更の情報を表示
 ``` gitattributes
-git blame <file\>
+git blame <file>
 ```
 
 ## 指定コミットのリビジョンの内容をワーキングディレクトリに反映(全てのファイルをcommit_idの状態に戻す)
 ``` gitattributes
-git checkout <commit_id\>
+git checkout <commit_id>
 ``` 
 
 # 履歴の修正
 
 ## 指定コミットによって加えられた変更をもとに戻す新しいコミットを作成､適用(コミットを打ち消すコミット)
 ``` gitattributes
-git revert <commit_id\>
+git revert <commit_id>
 ```
 
 ## 現在のブランチのHEADを指定コミットまで移動､ステージングされた内容をクリアし､ワーキングディレクトリの変更状態を保つ  
 ※ワーキングディレクトリの作業内容は保持される   
 ``` gitattributes
-git reset <commit_id\>
+git reset <commit_id>
 ```
 
 ## 現在のブランチのHEADを指定コミットまで移動､ステージングエリアとワーキングディレクトリの状態をクリア
 ※ワーキングディレクトリの作業内容は保持されない  
 ``` gitattributes
-git reset --hard <commit_id\>
+git reset --hard <commit_id>
 ```
 
 ## コミット履歴を修正(rebasee -i)
 ``` gitattributes
-git rebase -i <commit_id\>
+git rebase -i <commit_id>
 ``` 
 
 |コマンド|説明|
@@ -439,12 +439,12 @@ git rebase -i <commit_id\>
 
 ## リモートリポジトリから全てのブランチの更新履歴をリモート追跡ブランチに取り込む
 ``` gitattributes
-git fetch <remote\>
+git fetch <remote>
 ``` 
 
 ## リモート追跡ブランチを指定ブランチに統合
 ``` gitattributes
-git merge <remote_torack_brancch\> <branch\>
+git merge <remote_torack_brancch> <branch>
 ``` 
 
 ## リモートの変更をダウンロードし、すぐに現在の作業ブランチにマージ
@@ -461,15 +461,15 @@ git pull <remote_branch> <branch>
 git push
 ```
 
-## <refspec\>として指定した名前をローカルリポジトリから探し､指定したリモートリポジトリの同名の参照を更新
+## <refspec>として指定した名前をローカルリポジトリから探し､指定したリモートリポジトリの同名の参照を更新
 ※ブランチ名を指定した場合､ブランチ名を含む参照をローカルリポジトリから検索し､リモートリポジトリをの同名の参照を更新  
 ``` gitattributes
-git push <remote_repository\> <refspec\>
+git push <remote_repository> <refspec>
 ```
 
 ## リモートブランチの更新履歴をリモート追跡ブランチに取り込み､リモート追跡ブランチを現在のブランチにマージ
 ``` gitattributes
-git push <remote_repository\>
+git push <remote_repository>
 ``` 
 
 
