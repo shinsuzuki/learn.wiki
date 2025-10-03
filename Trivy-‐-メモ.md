@@ -798,3 +798,6 @@ See https://avd.aquasec.com/misconfig/ksv118
 
 PS C:\...\trivy-test>
 ```
+
+<img width="1786" height="1201" alt="image" src="https://github.com/user-attachments/assets/f81dd61b-e10c-466c-8933-9714b8bf1d39" />
+
