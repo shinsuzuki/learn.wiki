@@ -407,7 +407,394 @@ See https://avd.aquasec.com/misconfig/ksv118
 
 ```
 
+```
+PS C:\...\trivy-test> trivy fs .\vue3-main -s MEDIUM,HIGH,CRITICAL
+2025-10-03T17:15:42+09:00       INFO    [vuln] Vulnerability scanning is enabled
+2025-10-03T17:15:42+09:00       INFO    [secret] Secret scanning is enabled
+2025-10-03T17:15:42+09:00       INFO    [secret] If your scanning is slow, please try '--scanners vuln' to disable secret scanning
+2025-10-03T17:15:42+09:00       INFO    [secret] Please see https://trivy.dev/v0.67/docs/scanner/secret#recommendation for faster secret detection
+2025-10-03T17:15:42+09:00       INFO    [npm] To collect the license information of packages, "npm install" needs to be performed beforehand    dir="hello-project/node_modules"
+2025-10-03T17:15:42+09:00       INFO    [npm] To collect the license information of packages, "npm install" needs to be performed beforehand    dir="my-vue3-todo/node_modules"
+2025-10-03T17:15:42+09:00       INFO    [npm] To collect the license information of packages, "npm install" needs to be performed beforehand    dir="vue-router/node_modules"
+2025-10-03T17:15:42+09:00       INFO    Suppressing dependencies for development and testing. To display them, try the '--include-dev-deps' flag.
+2025-10-03T17:15:42+09:00       INFO    Number of language-specific files       num=3
+2025-10-03T17:15:42+09:00       INFO    [npm] Detecting vulnerabilities...
+
+Report Summary
+
+┌─────────────────────────────────┬──────┬─────────────────┬─────────┐
+│             Target              │ Type │ Vulnerabilities │ Secrets │
+├─────────────────────────────────┼──────┼─────────────────┼─────────┤
+│ hello-project/package-lock.json │ npm  │        1        │    -    │
+├─────────────────────────────────┼──────┼─────────────────┼─────────┤
+│ my-vue3-todo/package-lock.json  │ npm  │        1        │    -    │
+├─────────────────────────────────┼──────┼─────────────────┼─────────┤
+│ vue-router/package-lock.json    │ npm  │        1        │    -    │
+└─────────────────────────────────┴──────┴─────────────────┴─────────┘
+Legend:
+- '-': Not scanned
+- '0': Clean (no security findings detected)
+
+
+hello-project/package-lock.json (npm)
+=====================================
+Total: 1 (MEDIUM: 1, HIGH: 0, CRITICAL: 0)
+
+┌─────────┬────────────────┬──────────┬────────┬───────────────────┬───────────────┬──────────────────────────────────────────────┐
+│ Library │ Vulnerability  │ Severity │ Status │ Installed Version │ Fixed Version │                    Title                     │
+├─────────┼────────────────┼──────────┼────────┼───────────────────┼───────────────┼──────────────────────────────────────────────┤
+│ nanoid  │ CVE-2024-55565 │ MEDIUM   │ fixed  │ 3.3.7             │ 5.0.9, 3.3.8  │ nanoid: nanoid mishandles non-integer values │
+│         │                │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2024-55565   │
+└─────────┴────────────────┴──────────┴────────┴───────────────────┴───────────────┴──────────────────────────────────────────────┘
+
+my-vue3-todo/package-lock.json (npm)
+====================================
+Total: 1 (MEDIUM: 1, HIGH: 0, CRITICAL: 0)
+
+┌─────────┬────────────────┬──────────┬────────┬───────────────────┬───────────────┬──────────────────────────────────────────────┐
+│ Library │ Vulnerability  │ Severity │ Status │ Installed Version │ Fixed Version │                    Title                     │
+├─────────┼────────────────┼──────────┼────────┼───────────────────┼───────────────┼──────────────────────────────────────────────┤
+│ nanoid  │ CVE-2024-55565 │ MEDIUM   │ fixed  │ 3.3.7             │ 5.0.9, 3.3.8  │ nanoid: nanoid mishandles non-integer values │
+│         │                │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2024-55565   │
+└─────────┴────────────────┴──────────┴────────┴───────────────────┴───────────────┴──────────────────────────────────────────────┘
+
+vue-router/package-lock.json (npm)
+==================================
+Total: 1 (MEDIUM: 1, HIGH: 0, CRITICAL: 0)
+
+┌─────────┬────────────────┬──────────┬────────┬───────────────────┬───────────────┬──────────────────────────────────────────────┐
+│ Library │ Vulnerability  │ Severity │ Status │ Installed Version │ Fixed Version │                    Title                     │
+├─────────┼────────────────┼──────────┼────────┼───────────────────┼───────────────┼──────────────────────────────────────────────┤
+│ nanoid  │ CVE-2024-55565 │ MEDIUM   │ fixed  │ 3.3.7             │ 5.0.9, 3.3.8  │ nanoid: nanoid mishandles non-integer values │
+│         │                │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2024-55565   │
+└─────────┴────────────────┴──────────┴────────┴───────────────────┴───────────────┴──────────────────────────────────────────────┘
+PS C:\...\trivy-test>
+```
+
+```
+PS C:\...\trivy-test>trivy image ubuntu:rolling
+2025-10-03T17:19:37+09:00       INFO    [vuln] Vulnerability scanning is enabled
+2025-10-03T17:19:37+09:00       INFO    [secret] Secret scanning is enabled
+2025-10-03T17:19:37+09:00       INFO    [secret] If your scanning is slow, please try '--scanners vuln' to disable secret scanning
+2025-10-03T17:19:37+09:00       INFO    [secret] Please see https://trivy.dev/v0.67/docs/scanner/secret#recommendation for faster secret detection
+2025-10-03T17:19:37+09:00       INFO    Detected OS     family="ubuntu" version="25.04"
+2025-10-03T17:19:37+09:00       INFO    [ubuntu] Detecting vulnerabilities...   os_version="25.04" pkg_num=87
+2025-10-03T17:19:37+09:00       INFO    Number of language-specific files       num=0
+
+Report Summary
+
+┌───────────────────────────────┬────────┬─────────────────┬─────────┐
+│            Target             │  Type  │ Vulnerabilities │ Secrets │
+├───────────────────────────────┼────────┼─────────────────┼─────────┤
+│ ubuntu:rolling (ubuntu 25.04) │ ubuntu │       17        │    -    │
+└───────────────────────────────┴────────┴─────────────────┴─────────┘
+Legend:
+- '-': Not scanned
+- '0': Clean (no security findings detected)
+
+
+ubuntu:rolling (ubuntu 25.04)
+=============================
+Total: 17 (UNKNOWN: 0, LOW: 7, MEDIUM: 10, HIGH: 0, CRITICAL: 0)
+
+┌─────────────────────────┬────────────────┬──────────┬──────────┬──────────────────────┬──────────────────┬──────────────────────────────────────────────────────────────┐
+│         Library         │ Vulnerability  │ Severity │  Status  │  Installed Version   │  Fixed Version   │                            Title                             │
+├─────────────────────────┼────────────────┼──────────┼──────────┼──────────────────────┼──────────────────┼──────────────────────────────────────────────────────────────┤
+│ coreutils               │ CVE-2016-2781  │ LOW      │ affected │ 9.5-1ubuntu1.25.04.2 │                  │ coreutils: Non-privileged session can escape to the parent   │
+│                         │                │          │          │                      │                  │ session in chroot                                            │
+│                         │                │          │          │                      │                  │ https://avd.aquasec.com/nvd/cve-2016-2781                    │
+├─────────────────────────┼────────────────┤          │          ├──────────────────────┼──────────────────┼──────────────────────────────────────────────────────────────┤
+│ gpgv                    │ CVE-2022-3219  │          │          │ 2.4.4-2ubuntu23.1    │                  │ gnupg: denial of service issue (resource consumption) using  │
+│                         │                │          │          │                      │                  │ compressed packets                                           │
+│                         │                │          │          │                      │                  │ https://avd.aquasec.com/nvd/cve-2022-3219                    │
+├─────────────────────────┼────────────────┤          │          ├──────────────────────┼──────────────────┼──────────────────────────────────────────────────────────────┤
+│ libgcrypt20             │ CVE-2024-2236  │          │          │ 1.11.0-6ubuntu1      │                  │ libgcrypt: vulnerable to Marvin Attack                       │
+│                         │                │          │          │                      │                  │ https://avd.aquasec.com/nvd/cve-2024-2236                    │
+├─────────────────────────┼────────────────┼──────────┤          ├──────────────────────┼──────────────────┼──────────────────────────────────────────────────────────────┤
+│ libpam-modules          │ CVE-2025-8941  │ MEDIUM   │          │ 1.5.3-7ubuntu4.4     │                  │ linux-pam: Incomplete fix for CVE-2025-6020                  │
+│                         │                │          │          │                      │                  │ https://avd.aquasec.com/nvd/cve-2025-8941                    │
+├─────────────────────────┤                │          │          │                      ├──────────────────┤                                                              │
+│ libpam-modules-bin      │                │          │          │                      │                  │                                                              │
+│                         │                │          │          │                      │                  │                                                              │
+├─────────────────────────┤                │          │          │                      ├──────────────────┤                                                              │
+│ libpam-runtime          │                │          │          │                      │                  │                                                              │
+│                         │                │          │          │                      │                  │                                                              │
+├─────────────────────────┤                │          │          │                      ├──────────────────┤                                                              │
+│ libpam0g                │                │          │          │                      │                  │                                                              │
+│                         │                │          │          │                      │                  │                                                              │
+├─────────────────────────┼────────────────┤          ├──────────┼──────────────────────┼──────────────────┼──────────────────────────────────────────────────────────────┤
+│ libpcre2-8-0            │ CVE-2025-58050 │          │ fixed    │ 10.45-1              │ 10.45-1ubuntu0.1 │ pcre2: PCRE2: heap-buffer-overflow read in match_ref due to  │
+│                         │                │          │          │                      │                  │ missing boundary restoration in...                           │
+│                         │                │          │          │                      │                  │ https://avd.aquasec.com/nvd/cve-2025-58050                   │
+├─────────────────────────┼────────────────┤          │          ├──────────────────────┼──────────────────┼──────────────────────────────────────────────────────────────┤
+│ libssl3t64              │ CVE-2025-9230  │          │          │ 3.4.1-1ubuntu3       │ 3.4.1-1ubuntu4   │ openssl: Out-of-bounds read & write in RFC 3211 KEK Unwrap   │
+│                         │                │          │          │                      │                  │ https://avd.aquasec.com/nvd/cve-2025-9230                    │
+│                         ├────────────────┤          │          │                      │                  ├──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2025-9231  │          │          │                      │                  │ openssl: Timing side-channel in SM2 algorithm on 64 bit ARM  │
+│                         │                │          │          │                      │                  │ https://avd.aquasec.com/nvd/cve-2025-9231                    │
+│                         ├────────────────┼──────────┤          │                      │                  ├──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2025-9232  │ LOW      │          │                      │                  │ openssl: Out-of-bounds read in HTTP client no_proxy handling │
+│                         │                │          │          │                      │                  │ https://avd.aquasec.com/nvd/cve-2025-9232                    │
+├─────────────────────────┼────────────────┤          ├──────────┼──────────────────────┼──────────────────┼──────────────────────────────────────────────────────────────┤
+│ login.defs              │ CVE-2024-56433 │          │ affected │ 1:4.16.0-7ubuntu1    │                  │ shadow-utils: Default subordinate ID configuration in        │
+│                         │                │          │          │                      │                  │ /etc/login.defs could lead to compromise                     │
+│                         │                │          │          │                      │                  │ https://avd.aquasec.com/nvd/cve-2024-56433                   │
+├─────────────────────────┼────────────────┼──────────┼──────────┼──────────────────────┼──────────────────┼──────────────────────────────────────────────────────────────┤
+│ openssl-provider-legacy │ CVE-2025-9230  │ MEDIUM   │ fixed    │ 3.4.1-1ubuntu3       │ 3.4.1-1ubuntu4   │ openssl: Out-of-bounds read & write in RFC 3211 KEK Unwrap   │
+│                         │                │          │          │                      │                  │ https://avd.aquasec.com/nvd/cve-2025-9230                    │
+│                         ├────────────────┤          │          │                      │                  ├──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2025-9231  │          │          │                      │                  │ openssl: Timing side-channel in SM2 algorithm on 64 bit ARM  │
+│                         │                │          │          │                      │                  │ https://avd.aquasec.com/nvd/cve-2025-9231                    │
+│                         ├────────────────┼──────────┤          │                      │                  ├──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2025-9232  │ LOW      │          │                      │                  │ openssl: Out-of-bounds read in HTTP client no_proxy handling │
+│                         │                │          │          │                      │                  │ https://avd.aquasec.com/nvd/cve-2025-9232                    │
+├─────────────────────────┼────────────────┤          ├──────────┼──────────────────────┼──────────────────┼──────────────────────────────────────────────────────────────┤
+│ passwd                  │ CVE-2024-56433 │          │ affected │ 1:4.16.0-7ubuntu1    │                  │ shadow-utils: Default subordinate ID configuration in        │
+│                         │                │          │          │                      │                  │ /etc/login.defs could lead to compromise                     │
+│                         │                │          │          │                      │                  │ https://avd.aquasec.com/nvd/cve-2024-56433                   │
+├─────────────────────────┼────────────────┼──────────┤          ├──────────────────────┼──────────────────┼──────────────────────────────────────────────────────────────┤
+│ tar                     │ CVE-2025-45582 │ MEDIUM   │          │ 1.35+dfsg-3.1        │                  │ tar: Tar path traversal                                      │
+│                         │                │          │          │                      │                  │ https://avd.aquasec.com/nvd/cve-2025-45582                   │
+└─────────────────────────┴────────────────┴──────────┴──────────┴──────────────────────┴──────────────────┴──────────────────────────────────────────────────────────────┘
+PS C:\...\trivy-test>
+```
+
+```
+PS C:\...\trivy-test>trivy config ./targets -s HIGH,CRITICAL
+2025-10-03T17:20:20+09:00       INFO    [misconfig] Misconfiguration scanning is enabled
+2025-10-03T17:20:20+09:00       INFO    Detected config files   num=2
+
+Report Summary
+
+┌─────────────────┬────────────┬───────────────────┐
+│     Target      │    Type    │ Misconfigurations │
+├─────────────────┼────────────┼───────────────────┤
+│ Dockerfile      │ dockerfile │         1         │
+├─────────────────┼────────────┼───────────────────┤
+│ deployment.yaml │ kubernetes │         3         │
+└─────────────────┴────────────┴───────────────────┘
+Legend:
+- '-': Not scanned
+- '0': Clean (no security findings detected)
+
+
+Dockerfile (dockerfile)
+=======================
+Tests: 20 (SUCCESSES: 19, FAILURES: 1)
+Failures: 1 (HIGH: 1, CRITICAL: 0)
+
+AVD-DS-0002 (HIGH): Specify at least 1 USER command in Dockerfile with non-root user as argument
+════════════════════════════════════════
+Running containers with 'root' user can lead to a container escape situation. It is a best practice to run containers as non-root users, which can be done by adding a 'USER' statement to the Dockerfile.
+
+See https://avd.aquasec.com/misconfig/ds002
+────────────────────────────────────────
 
 
 
+deployment.yaml (kubernetes)
+============================
+Tests: 23 (SUCCESSES: 20, FAILURES: 3)
+Failures: 3 (HIGH: 3, CRITICAL: 0)
 
+AVD-KSV-0014 (HIGH): Container 'nginx-alpine' of Deployment 'nginx-alpine' should set 'securityContext.readOnlyRootFilesystem' to true
+════════════════════════════════════════
+An immutable root file system prevents applications from writing to their local disk. This can limit intrusions, as attackers will not be able to tamper with the file system or write foreign executables to disk.
+
+See https://avd.aquasec.com/misconfig/ksv014
+────────────────────────────────────────
+ deployment.yaml:16-19
+────────────────────────────────────────
+  16 ┌       - name: nginx-alpine
+  17 │         image: nginx:alpine
+  18 │         ports:
+  19 └         - containerPort: 80
+────────────────────────────────────────
+
+
+AVD-KSV-0118 (HIGH): container nginx-alpine in default namespace is using the default security context
+════════════════════════════════════════
+Security context controls the allocation of security parameters for the pod/container/volume, ensuring the appropriate level of protection. Relying on default security context may expose vulnerabilities to potential attacks that rely on privileged access.
+
+See https://avd.aquasec.com/misconfig/ksv118
+────────────────────────────────────────
+ deployment.yaml:16-19
+────────────────────────────────────────
+  16 ┌       - name: nginx-alpine
+  17 │         image: nginx:alpine
+  18 │         ports:
+  19 └         - containerPort: 80
+────────────────────────────────────────
+
+
+AVD-KSV-0118 (HIGH): deployment nginx-alpine in default namespace is using the default security context, which allows root privileges
+════════════════════════════════════════
+Security context controls the allocation of security parameters for the pod/container/volume, ensuring the appropriate level of protection. Relying on default security context may expose vulnerabilities to potential attacks that rely on privileged access.
+
+See https://avd.aquasec.com/misconfig/ksv118
+────────────────────────────────────────
+ deployment.yaml:15-19
+────────────────────────────────────────
+  15 ┌       containers:
+  16 │       - name: nginx-alpine
+  17 │         image: nginx:alpine
+  18 │         ports:
+  19 └         - containerPort: 80
+────────────────────────────────────────
+
+
+PS C:\...\trivy-test>
+```
+
+
+```
+PS C:\...\trivy-test>trivy fs .\vue3-main -s MEDIUM,HIGH,CRITICAL                                       
+2025-10-03T17:21:05+09:00       INFO    [vuln] Vulnerability scanning is enabled
+2025-10-03T17:21:05+09:00       INFO    [secret] Secret scanning is enabled
+2025-10-03T17:21:05+09:00       INFO    [secret] If your scanning is slow, please try '--scanners vuln' to disable secret scanning
+2025-10-03T17:21:05+09:00       INFO    [secret] Please see https://trivy.dev/v0.67/docs/scanner/secret#recommendation for faster secret detection
+2025-10-03T17:21:05+09:00       INFO    [npm] To collect the license information of packages, "npm install" needs to be performed beforehand    dir="hello-project/node_modules"
+2025-10-03T17:21:05+09:00       INFO    [npm] To collect the license information of packages, "npm install" needs to be performed beforehand    dir="my-vue3-todo/node_modules"
+2025-10-03T17:21:05+09:00       INFO    [npm] To collect the license information of packages, "npm install" needs to be performed beforehand    dir="vue-router/node_modules"
+2025-10-03T17:21:05+09:00       INFO    Suppressing dependencies for development and testing. To display them, try the '--include-dev-deps' flag.
+2025-10-03T17:21:05+09:00       INFO    Number of language-specific files       num=3
+2025-10-03T17:21:05+09:00       INFO    [npm] Detecting vulnerabilities...
+
+Report Summary
+
+┌─────────────────────────────────┬──────┬─────────────────┬─────────┐
+│             Target              │ Type │ Vulnerabilities │ Secrets │
+├─────────────────────────────────┼──────┼─────────────────┼─────────┤
+│ hello-project/package-lock.json │ npm  │        1        │    -    │
+├─────────────────────────────────┼──────┼─────────────────┼─────────┤
+│ my-vue3-todo/package-lock.json  │ npm  │        1        │    -    │
+├─────────────────────────────────┼──────┼─────────────────┼─────────┤
+│ vue-router/package-lock.json    │ npm  │        1        │    -    │
+└─────────────────────────────────┴──────┴─────────────────┴─────────┘
+Legend:
+- '-': Not scanned
+- '0': Clean (no security findings detected)
+
+
+hello-project/package-lock.json (npm)
+=====================================
+Total: 1 (MEDIUM: 1, HIGH: 0, CRITICAL: 0)
+
+┌─────────┬────────────────┬──────────┬────────┬───────────────────┬───────────────┬──────────────────────────────────────────────┐
+│ Library │ Vulnerability  │ Severity │ Status │ Installed Version │ Fixed Version │                    Title                     │
+├─────────┼────────────────┼──────────┼────────┼───────────────────┼───────────────┼──────────────────────────────────────────────┤
+│ nanoid  │ CVE-2024-55565 │ MEDIUM   │ fixed  │ 3.3.7             │ 5.0.9, 3.3.8  │ nanoid: nanoid mishandles non-integer values │
+│         │                │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2024-55565   │
+└─────────┴────────────────┴──────────┴────────┴───────────────────┴───────────────┴──────────────────────────────────────────────┘
+
+my-vue3-todo/package-lock.json (npm)
+====================================
+Total: 1 (MEDIUM: 1, HIGH: 0, CRITICAL: 0)
+
+┌─────────┬────────────────┬──────────┬────────┬───────────────────┬───────────────┬──────────────────────────────────────────────┐
+│ Library │ Vulnerability  │ Severity │ Status │ Installed Version │ Fixed Version │                    Title                     │
+├─────────┼────────────────┼──────────┼────────┼───────────────────┼───────────────┼──────────────────────────────────────────────┤
+│ nanoid  │ CVE-2024-55565 │ MEDIUM   │ fixed  │ 3.3.7             │ 5.0.9, 3.3.8  │ nanoid: nanoid mishandles non-integer values │
+│         │                │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2024-55565   │
+└─────────┴────────────────┴──────────┴────────┴───────────────────┴───────────────┴──────────────────────────────────────────────┘
+
+vue-router/package-lock.json (npm)
+==================================
+Total: 1 (MEDIUM: 1, HIGH: 0, CRITICAL: 0)
+
+┌─────────┬────────────────┬──────────┬────────┬───────────────────┬───────────────┬──────────────────────────────────────────────┐
+│ Library │ Vulnerability  │ Severity │ Status │ Installed Version │ Fixed Version │                    Title                     │
+├─────────┼────────────────┼──────────┼────────┼───────────────────┼───────────────┼──────────────────────────────────────────────┤
+│ nanoid  │ CVE-2024-55565 │ MEDIUM   │ fixed  │ 3.3.7             │ 5.0.9, 3.3.8  │ nanoid: nanoid mishandles non-integer values │
+│         │                │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2024-55565   │
+└─────────┴────────────────┴──────────┴────────┴───────────────────┴───────────────┴──────────────────────────────────────────────┘
+PS C:\...\trivy-test>
+```
+
+```
+PS C:\...\trivy-test>trivy fs -s HIGH,CRITICAL --scanners misconfig .\targets
+2025-10-03T17:21:44+09:00       INFO    [misconfig] Misconfiguration scanning is enabled
+2025-10-03T17:21:45+09:00       INFO    Number of language-specific files       num=0
+2025-10-03T17:21:45+09:00       INFO    Detected config files   num=2
+
+Report Summary
+
+┌─────────────────┬────────────┬───────────────────┐
+│     Target      │    Type    │ Misconfigurations │
+├─────────────────┼────────────┼───────────────────┤
+│ Dockerfile      │ dockerfile │         1         │
+├─────────────────┼────────────┼───────────────────┤
+│ deployment.yaml │ kubernetes │         3         │
+└─────────────────┴────────────┴───────────────────┘
+Legend:
+- '-': Not scanned
+- '0': Clean (no security findings detected)
+
+
+Dockerfile (dockerfile)
+=======================
+Tests: 20 (SUCCESSES: 19, FAILURES: 1)
+Failures: 1 (HIGH: 1, CRITICAL: 0)
+
+AVD-DS-0002 (HIGH): Specify at least 1 USER command in Dockerfile with non-root user as argument
+════════════════════════════════════════
+Running containers with 'root' user can lead to a container escape situation. It is a best practice to run containers as non-root users, which can be done by adding a 'USER' statement to the Dockerfile.
+
+See https://avd.aquasec.com/misconfig/ds002
+────────────────────────────────────────
+
+
+
+deployment.yaml (kubernetes)
+============================
+Tests: 23 (SUCCESSES: 20, FAILURES: 3)
+Failures: 3 (HIGH: 3, CRITICAL: 0)
+
+AVD-KSV-0014 (HIGH): Container 'nginx-alpine' of Deployment 'nginx-alpine' should set 'securityContext.readOnlyRootFilesystem' to true
+════════════════════════════════════════
+An immutable root file system prevents applications from writing to their local disk. This can limit intrusions, as attackers will not be able to tamper with the file system or write foreign executables to disk.
+
+See https://avd.aquasec.com/misconfig/ksv014
+────────────────────────────────────────
+ deployment.yaml:16-19
+────────────────────────────────────────
+  16 ┌       - name: nginx-alpine
+  17 │         image: nginx:alpine
+  18 │         ports:
+  19 └         - containerPort: 80
+────────────────────────────────────────
+
+
+AVD-KSV-0118 (HIGH): container nginx-alpine in default namespace is using the default security context
+════════════════════════════════════════
+Security context controls the allocation of security parameters for the pod/container/volume, ensuring the appropriate level of protection. Relying on default security context may expose vulnerabilities to potential attacks that rely on privileged access.
+
+See https://avd.aquasec.com/misconfig/ksv118
+────────────────────────────────────────
+ deployment.yaml:16-19
+────────────────────────────────────────
+  16 ┌       - name: nginx-alpine
+  17 │         image: nginx:alpine
+  18 │         ports:
+  19 └         - containerPort: 80
+────────────────────────────────────────
+
+
+AVD-KSV-0118 (HIGH): deployment nginx-alpine in default namespace is using the default security context, which allows root privileges
+════════════════════════════════════════
+Security context controls the allocation of security parameters for the pod/container/volume, ensuring the appropriate level of protection. Relying on default security context may expose vulnerabilities to potential attacks that rely on privileged access.
+
+See https://avd.aquasec.com/misconfig/ksv118
+────────────────────────────────────────
+ deployment.yaml:15-19
+────────────────────────────────────────
+  15 ┌       containers:
+  16 │       - name: nginx-alpine
+  17 │         image: nginx:alpine
+  18 │         ports:
+  19 └         - containerPort: 80
+────────────────────────────────────────
+
+
+PS C:\...\trivy-test>
+```
