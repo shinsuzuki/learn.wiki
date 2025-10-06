@@ -425,7 +425,7 @@ if __name__ == "__main__":
 
 # SQLAlchemy - select
 
-## sample - session
+# sample - session
 
 ```python 
 import sqlalchemy
@@ -460,7 +460,7 @@ if __name__ == '__main__':
     main()
 ```
 
-## sample - sql
+# sample - sql
 
 ``` python
 import sqlalchemy
@@ -482,7 +482,7 @@ if __name__ == '__main__':
     main()
 ```
 
-## sample - ini or yaml ファイル
+# sample - ini or yaml ファイル
 ``` python
 import configparser
 import yaml
@@ -528,7 +528,7 @@ user:
   name: sato
 ```
 
-## sample - logger
+# sample - logger
 ``` python
 import logging
 import logzero
@@ -580,7 +580,7 @@ if __name__ == "__main__":
 # 2024/01/27 02:41:50 WARNING: warninig!
 ```
 
-## sample - Flask API
+# sample - Flask API
 
 ``` python
 # server.py
@@ -641,7 +641,7 @@ print("==================> script end")
 
 ```
 
-## sample - CSV
+# sample - CSV
 ``` python
 import csv
 import locale
@@ -666,7 +666,7 @@ df = pd.DataFrame(data)
 df.to_csv("output.csv",index=False, encoding=encoding, quoting=csv.QUOTE_NONNUMERIC)
 ```
 
-## sample - ファイル
+# sample - ファイル
 ```
 import sys
 
@@ -715,7 +715,7 @@ for line in iohelper.read_all_lines("./temp/new_file.txt"):
     print(line)
 ```
 
-## sample - ファイル(デフォルト)
+# sample - ファイル(デフォルト)
 ``` python
 lines=[]
     with open("test3.txt", "r", encoding="utf8") as file:
@@ -731,7 +731,7 @@ lines=[]
 
 ```
 
-## sample -dir作成
+# sample -dir作成
 ``` python
  lines = []
     for i in range(3):
@@ -741,7 +741,7 @@ lines=[]
         file.writelines("\n".join(lines))
 ```
 
-## sample- ファイルコピー、削除
+# sample- ファイルコピー、削除
 ``` python
  lines = []
     for i in range(3):
@@ -751,7 +751,7 @@ lines=[]
         file.writelines("\n".join(lines))
 ```
 
-## sample- ファイル一覧
+# sample- ファイル一覧
 ``` python
 import pathlib
 
