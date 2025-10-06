@@ -731,4 +731,13 @@ lines=[]
 
 ```
 
+## sample -dir作成
+``` python
+ lines = []
+    for i in range(3):
+        lines.append("test1" + str(i))
+
+    with open("test3.txt", "w", encoding="utf8") as file:
+        file.writelines("\n".join(lines))
+```
 
