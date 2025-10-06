@@ -508,7 +508,7 @@ if __name__ == "__main__":
     main()
 ```
 
-#### iniファイル
+## iniファイル
 ```
 [server]
 host = aaa.bbb.ccc.ddd
@@ -518,7 +518,7 @@ port = 50001
 name = sato
 ```
 
-#### yamlファイル
+## yamlファイル
 ```
 server:
   host: aa.bb.cc.dd
