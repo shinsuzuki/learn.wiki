@@ -741,3 +741,35 @@ lines=[]
         file.writelines("\n".join(lines))
 ```
 
+## sample- ファイルコピー、削除
+``` python
+ lines = []
+    for i in range(3):
+        lines.append("test1" + str(i))
+
+    with open("test3.txt", "w", encoding="utf8") as file:
+        file.writelines("\n".join(lines))
+```
+
+## sample- ファイル一覧
+``` python
+import pathlib
+
+path = pathlib.Path()
+
+print(path)             # 相対パス
+print(path.resolve())   # フルパス
+print(path.cwd())       # カレントディレクトリ
+jp = path / ('abc')     # パス結合
+print(jp)
+
+print("> pathlib")
+for p in  path.glob("**/*.txt"):
+    if not p.is_dir():
+        print( "file > ")
+        print(p.name)       # ファイル名
+        print(p.stem)       # ファイル名(拡張子なし)
+        print(p.suffix)     # 拡張子のみ
+        print(p)            # 相対パスとファイル名
+        print(p.resolve())  # フルパス
+```
