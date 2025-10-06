@@ -482,3 +482,49 @@ if __name__ == '__main__':
     main()
 ```
 
+## sample - ini or yaml ファイル
+``` python
+import configparser
+import yaml
+
+
+def main():
+    print("== ini")
+    config = configparser.ConfigParser()
+    config.read("config.ini")
+    print(config["server"]["host"])
+    print(config["server"]["port"])
+    print(config["user"]["name"])
+
+    print("== yaml")
+    with open("config.yml", "r") as yamlfile:
+        yconfig = yaml.safe_load(yamlfile)
+        print(yconfig["server"]["host"])
+        print(yconfig["server"]["port"])
+        print(yconfig["user"]["name"])
+
+
+if __name__ == "__main__":
+    main()
+```
+
+#### iniファイル
+```
+[server]
+host = aaa.bbb.ccc.ddd
+port = 50001
+
+[user]
+name = sato
+```
+
+#### yamlファイル
+```
+server:
+  host: aa.bb.cc.dd
+  port: 5001
+
+user:
+  name: sato
+```
+
