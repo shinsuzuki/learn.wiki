@@ -16,3 +16,4 @@
 ## VSCodeのデバッグ
 - [VSCode(Cursor)とFastAPIでデバッガを使う](https://zenn.dev/hosimesi/articles/95158c687ec12b)
 - [公式のデバッグ](https://fastapi.tiangolo.com/ja/tutorial/debugging/#_3)
+- [【Python】VScodeでFastAPIをデバッグする方法](https://scrawledtechblog.com/python-vscode-fastapi-debug/)
