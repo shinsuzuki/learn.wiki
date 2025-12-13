@@ -14,5 +14,5 @@
 - [SQLAlchemy 2.0 Documentation - 私家版日本語訳ドキュメント](https://www.neko-neko-tech-tech.life/docs/sqlalchemy/html/index.html)
 
 ## VSCodeのデバッグ
-- [https://zenn.dev/hosimesi/articles/95158c687ec12b](VSCode(Cursor)とFastAPIでデバッガを使う)
-- [https://fastapi.tiangolo.com/ja/tutorial/debugging/#_3](公式のデバッグ)
+- [VSCode(Cursor)とFastAPIでデバッガを使う](https://zenn.dev/hosimesi/articles/95158c687ec12b)
+- [公式のデバッグ](https://fastapi.tiangolo.com/ja/tutorial/debugging/#_3)
