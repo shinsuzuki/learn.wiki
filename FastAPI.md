@@ -4,6 +4,9 @@
 - [チュートリアル - ユーザーガイド](https://fastapi.tiangolo.com/ja/tutorial/)
 - [FastAPI入門](https://zenn.dev/sh0nk/books/537bb028709ab9)
 
+## API参考
+ - [電子申請届出システムAPI連携仕様書](https://www.mhlw.go.jp/content/12300000/001234800.pdf)
+
 
 ## SQLAlchemy 
 - [【sqlalchemy】PythonでDB操作：SQLAlchemyの基本的な使用方法](https://techorgana.com/python/module/sqlalchemy/2366/)
